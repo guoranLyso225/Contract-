@@ -1,0 +1,89 @@
+0 verbose cli D:\App\Node.js\node.exe D:\App\Node.js\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:D:\App\Node.js\node_modules\npm\npmrc
+4 silly config load:file:F:\Contract\.npmrc
+5 silly config load:file:C:\Users\78166\.npmrc
+6 silly config load:file:F:\Contract\“\App\Node.js\node_global”\etc\npmrc
+7 verbose title npm create vite@latest frontend --template vue
+8 verbose argv "create" "vite@latest" "frontend" "--" "--template" "vue"
+9 verbose logfile logs-max:10 dir:F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_51_48_071Z-
+10 verbose logfile F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_51_48_071Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/create-vite 363ms (cache miss)
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/npm 1332ms
+16 silly idealTree buildDeps
+17 silly fetch manifest create-vite@8.3.0
+18 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/create-vite cache-miss
+19 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/create-vite 239ms (cache miss)
+20 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/create-vite set size:undefined disposed:false
+21 silly placeDep ROOT create-vite@8.3.0 OK for:  want: 8.3.0
+22 warn EBADENGINE Unsupported engine {
+22 warn EBADENGINE   package: 'create-vite@8.3.0',
+22 warn EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+22 warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+22 warn EBADENGINE }
+23 silly reify moves {}
+24 silly audit bulk request { 'create-vite': [ '8.3.0' ] }
+25 silly tarball no local data for create-vite@https://mirrors.huaweicloud.com/repository/npm/create-vite/-/create-vite-8.3.0.tgz. Extracting by manifest.
+26 http fetch POST 405 https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/advisories/bulk 49ms
+27 silly audit bulk request failed [object Object]
+28 http fetch POST 405 https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick 48ms
+29 verbose audit error HttpErrorGeneral: 405 Method Not Allowed - POST https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick
+29 verbose audit error     at D:\App\Node.js\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+29 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+29 verbose audit error     at async [getReport] (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:336:21)
+29 verbose audit error     at async AuditReport.run (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+29 verbose audit error   headers: [Object: null prototype] {
+29 verbose audit error     date: [ 'Thu, 26 Feb 2026 06:51:53 GMT' ],
+29 verbose audit error     'content-type': [ 'application/json;charset=UTF-8' ],
+29 verbose audit error     'transfer-encoding': [ 'chunked' ],
+29 verbose audit error     connection: [ 'keep-alive' ],
+29 verbose audit error     'set-cookie': [
+29 verbose audit error       'HWWAFSESID=c788710a5a6f89dd5e30; path=/',
+29 verbose audit error       'HWWAFSESTIME=1772088710791; path=/'
+29 verbose audit error     ],
+29 verbose audit error     'lubanops-gtrace-id': [ 'v-648614-1772088713902-1069120488' ],
+29 verbose audit error     'lubanops-nenv-id': [ '269996' ],
+29 verbose audit error     server: [ 'elb' ],
+29 verbose audit error     'x-fetch-attempts': [ '1' ]
+29 verbose audit error   },
+29 verbose audit error   statusCode: 405,
+29 verbose audit error   code: 'E405',
+29 verbose audit error   method: 'POST',
+29 verbose audit error   uri: 'https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick',
+29 verbose audit error   body: { errors: [ [Object] ] },
+29 verbose audit error   pkgid: 'quick'
+29 verbose audit error }
+30 silly audit error [object Object]
+31 silly audit report null
+32 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/create-vite/-/create-vite-8.3.0.tgz 304ms (cache miss)
+33 verbose stack Error: command failed
+33 verbose stack     at promiseSpawn (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:22:22)
+33 verbose stack     at spawnWithShell (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+33 verbose stack     at promiseSpawn (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+33 verbose stack     at runScriptPkg (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:77:13)
+33 verbose stack     at runScript (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+33 verbose stack     at run (D:\App\Node.js\node_modules\npm\node_modules\libnpmexec\lib\run-script.js:48:10)
+33 verbose stack     at async exec (D:\App\Node.js\node_modules\npm\node_modules\libnpmexec\lib\index.js:293:10)
+33 verbose stack     at async Init.execCreate (D:\App\Node.js\node_modules\npm\lib\commands\init.js:136:5)
+33 verbose stack     at async Init.exec (D:\App\Node.js\node_modules\npm\lib\commands\init.js:44:14)
+33 verbose stack     at async Npm.exec (D:\App\Node.js\node_modules\npm\lib\npm.js:207:9)
+34 error code 1
+35 error path F:\Contract
+36 error command failed
+37 error command C:\WINDOWS\system32\cmd.exe /d /s /c create-vite frontend --template vue
+38 verbose cwd F:\Contract
+39 verbose os Windows_NT 10.0.22621
+40 verbose node v18.20.8
+41 verbose npm  v10.8.2
+42 notice
+42 notice New [31mmajor[39m version of npm available! [31m10.8.2[39m -> [34m11.11.0[39m
+42 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.11.0[39m
+42 notice To update run: [4mnpm install -g npm@11.11.0[24m
+42 notice  { force: true, [Symbol(proc-log.meta)]: true }
+43 verbose exit 1
+44 verbose code 1
+45 error A complete log of this run can be found in: F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_51_48_071Z-debug-0.log

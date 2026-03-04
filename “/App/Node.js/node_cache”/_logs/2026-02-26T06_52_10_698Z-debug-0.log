@@ -1,0 +1,18 @@
+0 verbose cli D:\App\Node.js\node.exe D:\App\Node.js\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:D:\App\Node.js\node_modules\npm\npmrc
+4 silly config load:file:F:\Contract\frontend\.npmrc
+5 silly config load:file:C:\Users\78166\.npmrc
+6 silly config load:file:F:\Contract\“\App\Node.js\node_global”\etc\npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_52_10_698Z-
+10 verbose logfile F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_52_10_698Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd F:\Contract\frontend
+13 verbose os Windows_NT 10.0.22621
+14 verbose node v18.20.8
+15 verbose npm  v10.8.2
+16 verbose exit 1
+17 verbose code 1

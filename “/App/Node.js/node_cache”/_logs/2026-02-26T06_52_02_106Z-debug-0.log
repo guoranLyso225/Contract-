@@ -1,0 +1,926 @@
+0 verbose cli D:\App\Node.js\node.exe D:\App\Node.js\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:D:\App\Node.js\node_modules\npm\npmrc
+4 silly config load:file:F:\Contract\frontend\.npmrc
+5 silly config load:file:C:\Users\78166\.npmrc
+6 silly config load:file:F:\Contract\“\App\Node.js\node_global”\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_52_02_106Z-
+10 verbose logfile F:\Contract\“\App\Node.js\node_cache”\_logs\2026-02-26T06_52_02_106Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest vue@^3.5.25
+15 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/vue cache-miss
+16 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/vue 499ms (cache miss)
+17 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/vue set size:undefined disposed:false
+18 silly fetch manifest typescript@*
+19 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/typescript cache-miss
+20 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/typescript 423ms (cache miss)
+21 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/typescript set size:undefined disposed:false
+22 silly fetch manifest @vitejs/plugin-vue@^6.0.2
+23 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vitejs%2fplugin-vue cache-miss
+24 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vitejs%2fplugin-vue 57ms (cache miss)
+25 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vitejs%2fplugin-vue set size:undefined disposed:false
+26 silly fetch manifest vite@^7.3.1
+27 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/vite cache-miss
+28 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/vite 754ms (cache miss)
+29 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/vite set size:undefined disposed:false
+30 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+31 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@types%2fnode cache-miss
+32 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@types%2fnode 257ms (cache miss)
+33 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@types%2fnode set size:undefined disposed:false
+34 silly fetch manifest jiti@>=1.21.0
+35 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/jiti cache-miss
+36 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/jiti 69ms (cache miss)
+37 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/jiti set size:undefined disposed:false
+38 silly fetch manifest less@^4.0.0
+39 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/less cache-miss
+40 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/less 72ms (cache miss)
+41 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/less set size:undefined disposed:false
+42 silly fetch manifest lightningcss@^1.21.0
+43 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/lightningcss cache-miss
+44 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/lightningcss 64ms (cache miss)
+45 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/lightningcss set size:undefined disposed:false
+46 silly fetch manifest sass@^1.70.0
+47 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/sass cache-miss
+48 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/sass 69ms (cache miss)
+49 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/sass set size:undefined disposed:false
+50 silly fetch manifest sass-embedded@^1.70.0
+51 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/sass-embedded cache-miss
+52 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/sass-embedded 65ms (cache miss)
+53 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/sass-embedded set size:undefined disposed:false
+54 silly fetch manifest stylus@>=0.54.8
+55 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/stylus cache-miss
+56 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/stylus 74ms (cache miss)
+57 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/stylus set size:undefined disposed:false
+58 silly fetch manifest sugarss@^5.0.0
+59 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/sugarss cache-miss
+60 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/sugarss 68ms (cache miss)
+61 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/sugarss set size:undefined disposed:false
+62 silly fetch manifest postcss@^8.3.3
+63 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/postcss cache-miss
+64 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/postcss 69ms (cache miss)
+65 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/postcss set size:undefined disposed:false
+66 silly fetch manifest terser@^5.16.0
+67 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/terser cache-miss
+68 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/terser 78ms (cache miss)
+69 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/terser set size:undefined disposed:false
+70 silly fetch manifest tsx@^4.8.1
+71 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/tsx cache-miss
+72 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/tsx 84ms (cache miss)
+73 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/tsx set size:undefined disposed:false
+74 silly fetch manifest yaml@^2.4.2
+75 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/yaml cache-miss
+76 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/yaml 61ms (cache miss)
+77 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/yaml set size:undefined disposed:false
+78 silly placeDep ROOT @vitejs/plugin-vue@6.0.4 OK for: frontend@0.0.0 want: ^6.0.2
+79 silly placeDep ROOT vite@7.3.1 OK for: @vitejs/plugin-vue@6.0.4 want: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0
+80 silly placeDep ROOT vue@3.5.29 OK for: @vitejs/plugin-vue@6.0.4 want: ^3.2.25
+81 silly fetch manifest @rolldown/pluginutils@1.0.0-rc.2
+82 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rolldown%2fpluginutils cache-miss
+83 silly fetch manifest @vue/shared@3.5.29
+84 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fshared cache-miss
+85 silly fetch manifest @vue/runtime-dom@3.5.29
+86 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fruntime-dom cache-miss
+87 silly fetch manifest @vue/compiler-sfc@3.5.29
+88 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-sfc cache-miss
+89 silly fetch manifest @vue/server-renderer@3.5.29
+90 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fserver-renderer cache-miss
+91 silly fetch manifest @vue/compiler-dom@3.5.29
+92 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-dom cache-miss
+93 silly fetch manifest fdir@^6.5.0
+94 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/fdir cache-miss
+95 silly fetch manifest rollup@^4.43.0
+96 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/rollup cache-miss
+97 silly fetch manifest esbuild@^0.27.0
+98 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/esbuild cache-miss
+99 silly fetch manifest postcss@^8.5.6
+100 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/postcss cache-miss
+101 silly fetch manifest picomatch@^4.0.3
+102 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/picomatch cache-miss
+103 silly fetch manifest tinyglobby@^0.2.15
+104 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/tinyglobby cache-miss
+105 silly fetch manifest fsevents@~2.3.3
+106 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/fsevents cache-miss
+107 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rolldown%2fpluginutils 75ms (cache miss)
+108 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rolldown%2fpluginutils set size:undefined disposed:false
+109 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/tinyglobby 325ms (cache miss)
+110 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/tinyglobby set size:undefined disposed:false
+111 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/fsevents 356ms (cache miss)
+112 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/fsevents set size:undefined disposed:false
+113 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/fdir 363ms (cache miss)
+114 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/fdir set size:undefined disposed:false
+115 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/picomatch 372ms (cache miss)
+116 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/picomatch set size:undefined disposed:false
+117 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fserver-renderer 397ms (cache miss)
+118 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fserver-renderer set size:undefined disposed:false
+119 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-sfc 415ms (cache miss)
+120 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-sfc set size:undefined disposed:false
+121 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-dom 429ms (cache miss)
+122 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-dom set size:undefined disposed:false
+123 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fshared 448ms (cache miss)
+124 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fshared set size:undefined disposed:false
+125 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/postcss 472ms (cache updated)
+126 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/postcss set size:undefined disposed:false
+127 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fruntime-dom 485ms (cache miss)
+128 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fruntime-dom set size:undefined disposed:false
+129 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/esbuild 595ms (cache miss)
+130 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/esbuild set size:undefined disposed:false
+131 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/rollup 844ms (cache miss)
+132 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/rollup set size:undefined disposed:false
+133 silly placeDep ROOT @rolldown/pluginutils@1.0.0-rc.2 OK for: @vitejs/plugin-vue@6.0.4 want: 1.0.0-rc.2
+134 silly placeDep ROOT esbuild@0.27.3 OK for: vite@7.3.1 want: ^0.27.0
+135 silly placeDep ROOT fdir@6.5.0 OK for: vite@7.3.1 want: ^6.5.0
+136 silly placeDep ROOT fsevents@2.3.3 OK for: vite@7.3.1 want: ~2.3.3
+137 silly placeDep ROOT picomatch@4.0.3 OK for: vite@7.3.1 want: ^4.0.3
+138 silly placeDep ROOT postcss@8.5.6 OK for: vite@7.3.1 want: ^8.5.6
+139 silly placeDep ROOT rollup@4.59.0 OK for: vite@7.3.1 want: ^4.43.0
+140 silly placeDep ROOT tinyglobby@0.2.15 OK for: vite@7.3.1 want: ^0.2.15
+141 silly fetch manifest @esbuild/aix-ppc64@0.27.3
+142 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2faix-ppc64 cache-miss
+143 silly fetch manifest @esbuild/android-arm@0.27.3
+144 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm cache-miss
+145 silly fetch manifest @esbuild/android-arm64@0.27.3
+146 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm64 cache-miss
+147 silly fetch manifest @esbuild/android-x64@0.27.3
+148 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-x64 cache-miss
+149 silly fetch manifest @esbuild/darwin-arm64@0.27.3
+150 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fdarwin-arm64 cache-miss
+151 silly fetch manifest @esbuild/darwin-x64@0.27.3
+152 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fdarwin-x64 cache-miss
+153 silly fetch manifest @esbuild/freebsd-arm64@0.27.3
+154 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-arm64 cache-miss
+155 silly fetch manifest @esbuild/freebsd-x64@0.27.3
+156 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-x64 cache-miss
+157 silly fetch manifest @esbuild/linux-arm@0.27.3
+158 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-arm cache-miss
+159 silly fetch manifest @esbuild/linux-arm64@0.27.3
+160 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-arm64 cache-miss
+161 silly fetch manifest @esbuild/linux-ia32@0.27.3
+162 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-ia32 cache-miss
+163 silly fetch manifest @esbuild/linux-loong64@0.27.3
+164 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-loong64 cache-miss
+165 silly fetch manifest @esbuild/linux-mips64el@0.27.3
+166 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-mips64el cache-miss
+167 silly fetch manifest @esbuild/linux-ppc64@0.27.3
+168 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-ppc64 cache-miss
+169 silly fetch manifest @esbuild/linux-riscv64@0.27.3
+170 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-riscv64 cache-miss
+171 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2faix-ppc64 73ms (cache miss)
+172 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2faix-ppc64 set size:undefined disposed:false
+173 silly fetch manifest @esbuild/linux-s390x@0.27.3
+174 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-s390x cache-miss
+175 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-arm64 93ms (cache miss)
+176 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-arm64 set size:undefined disposed:false
+177 silly fetch manifest @esbuild/linux-x64@0.27.3
+178 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-x64 cache-miss
+179 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-mips64el 102ms (cache miss)
+180 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-mips64el set size:undefined disposed:false
+181 silly fetch manifest @esbuild/netbsd-arm64@0.27.3
+182 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-arm64 cache-miss
+183 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fdarwin-x64 151ms (cache miss)
+184 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fdarwin-x64 set size:undefined disposed:false
+185 silly fetch manifest @esbuild/netbsd-x64@0.27.3
+186 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-x64 cache-miss
+187 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-arm64 153ms (cache miss)
+188 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-arm64 set size:undefined disposed:false
+189 silly fetch manifest @esbuild/openbsd-arm64@0.27.3
+190 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-arm64 cache-miss
+191 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-ppc64 152ms (cache miss)
+192 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-ppc64 set size:undefined disposed:false
+193 silly fetch manifest @esbuild/openbsd-x64@0.27.3
+194 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-x64 cache-miss
+195 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm64 164ms (cache miss)
+196 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm64 set size:undefined disposed:false
+197 silly fetch manifest @esbuild/openharmony-arm64@0.27.3
+198 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenharmony-arm64 cache-miss
+199 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-x64 163ms (cache miss)
+200 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2ffreebsd-x64 set size:undefined disposed:false
+201 silly fetch manifest @esbuild/sunos-x64@0.27.3
+202 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fsunos-x64 cache-miss
+203 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-arm 166ms (cache miss)
+204 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-arm set size:undefined disposed:false
+205 silly fetch manifest @esbuild/win32-arm64@0.27.3
+206 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-arm64 cache-miss
+207 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-loong64 167ms (cache miss)
+208 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-loong64 set size:undefined disposed:false
+209 silly fetch manifest @esbuild/win32-ia32@0.27.3
+210 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-ia32 cache-miss
+211 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-s390x 106ms (cache miss)
+212 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-s390x set size:undefined disposed:false
+213 silly fetch manifest @esbuild/win32-x64@0.27.3
+214 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-x64 cache-miss
+215 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-x64 82ms (cache miss)
+216 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-x64 set size:undefined disposed:false
+217 silly fetch manifest nanoid@^3.3.11
+218 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/nanoid cache-miss
+219 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-arm64 76ms (cache miss)
+220 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-arm64 set size:undefined disposed:false
+221 silly fetch manifest picocolors@^1.1.1
+222 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/picocolors cache-miss
+223 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-x64 191ms (cache miss)
+224 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-x64 set size:undefined disposed:false
+225 silly fetch manifest source-map-js@^1.2.1
+226 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/source-map-js cache-miss
+227 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fdarwin-arm64 201ms (cache miss)
+228 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fdarwin-arm64 set size:undefined disposed:false
+229 silly fetch manifest @types/estree@1.0.8
+230 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@types%2festree cache-miss
+231 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-x64 57ms (cache miss)
+232 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fnetbsd-x64 set size:undefined disposed:false
+233 silly fetch manifest @rollup/rollup-darwin-arm64@4.59.0
+234 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-arm64 cache-miss
+235 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-x64 60ms (cache miss)
+236 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-x64 set size:undefined disposed:false
+237 silly fetch manifest @rollup/rollup-android-arm64@4.59.0
+238 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm64 cache-miss
+239 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-arm64 71ms (cache miss)
+240 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenbsd-arm64 set size:undefined disposed:false
+241 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.59.0
+242 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-arm64-msvc cache-miss
+243 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fsunos-x64 61ms (cache miss)
+244 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fsunos-x64 set size:undefined disposed:false
+245 silly fetch manifest @rollup/rollup-freebsd-arm64@4.59.0
+246 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-arm64 cache-miss
+247 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenharmony-arm64 71ms (cache miss)
+248 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fopenharmony-arm64 set size:undefined disposed:false
+249 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.59.0
+250 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-gnu cache-miss
+251 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm 261ms (cache miss)
+252 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fandroid-arm set size:undefined disposed:false
+253 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.59.0
+254 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-musl cache-miss
+255 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/picocolors 75ms (cache miss)
+256 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/picocolors set size:undefined disposed:false
+257 silly fetch manifest @rollup/rollup-android-arm-eabi@4.59.0
+258 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm-eabi cache-miss
+259 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/source-map-js 70ms (cache miss)
+260 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/source-map-js set size:undefined disposed:false
+261 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.59.0
+262 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-gnueabihf cache-miss
+263 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-x64 86ms (cache miss)
+264 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-x64 set size:undefined disposed:false
+265 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.59.0
+266 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-musleabihf cache-miss
+267 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-ia32 95ms (cache miss)
+268 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-ia32 set size:undefined disposed:false
+269 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.59.0
+270 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-ia32-msvc cache-miss
+271 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/nanoid 89ms (cache miss)
+272 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/nanoid set size:undefined disposed:false
+273 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.59.0
+274 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-gnu cache-miss
+275 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-arm64 103ms (cache miss)
+276 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2fwin32-arm64 set size:undefined disposed:false
+277 silly fetch manifest @rollup/rollup-linux-loong64-musl@4.59.0
+278 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-musl cache-miss
+279 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@types%2festree 78ms (cache miss)
+280 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@types%2festree set size:undefined disposed:false
+281 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.59.0
+282 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-gnu cache-miss
+283 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-arm64 64ms (cache miss)
+284 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-arm64 set size:undefined disposed:false
+285 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.59.0
+286 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-musl cache-miss
+287 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-arm64 84ms (cache miss)
+288 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-arm64 set size:undefined disposed:false
+289 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.59.0
+290 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-gnu cache-miss
+291 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-arm64-msvc 80ms (cache miss)
+292 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-arm64-msvc set size:undefined disposed:false
+293 silly fetch manifest @rollup/rollup-linux-ppc64-musl@4.59.0
+294 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-musl cache-miss
+295 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-ia32-msvc 84ms (cache miss)
+296 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-ia32-msvc set size:undefined disposed:false
+297 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.59.0
+298 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-s390x-gnu cache-miss
+299 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-riscv64 379ms (cache miss)
+300 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-riscv64 set size:undefined disposed:false
+301 silly fetch manifest @rollup/rollup-darwin-x64@4.59.0
+302 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-x64 cache-miss
+303 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-musl 120ms (cache miss)
+304 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-musl set size:undefined disposed:false
+305 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.59.0
+306 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-gnu cache-miss
+307 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-gnu 160ms (cache miss)
+308 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-gnu set size:undefined disposed:false
+309 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.59.0
+310 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-msvc cache-miss
+311 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-gnu 142ms (cache miss)
+312 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-loong64-gnu set size:undefined disposed:false
+313 silly fetch manifest @rollup/rollup-freebsd-x64@4.59.0
+314 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-x64 cache-miss
+315 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-gnu 128ms (cache miss)
+316 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-gnu set size:undefined disposed:false
+317 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.59.0
+318 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-gnu cache-miss
+319 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-musl 121ms (cache miss)
+320 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-ppc64-musl set size:undefined disposed:false
+321 silly fetch manifest @rollup/rollup-linux-x64-musl@4.59.0
+322 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-musl cache-miss
+323 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-musleabihf 171ms (cache miss)
+324 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-musleabihf set size:undefined disposed:false
+325 silly fetch manifest @rollup/rollup-openbsd-x64@4.59.0
+326 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-openbsd-x64 cache-miss
+327 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-musl 181ms (cache miss)
+328 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm64-musl set size:undefined disposed:false
+329 silly fetch manifest @rollup/rollup-openharmony-arm64@4.59.0
+330 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-openharmony-arm64 cache-miss
+331 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-musl 156ms (cache miss)
+332 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-musl set size:undefined disposed:false
+333 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-gnueabihf 197ms (cache miss)
+334 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-arm-gnueabihf set size:undefined disposed:false
+335 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm-eabi 205ms (cache miss)
+336 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm-eabi set size:undefined disposed:false
+337 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-ia32 470ms (cache miss)
+338 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@esbuild%2flinux-ia32 set size:undefined disposed:false
+339 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-s390x-gnu 120ms (cache miss)
+340 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-s390x-gnu set size:undefined disposed:false
+341 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-gnu 196ms (cache miss)
+342 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-riscv64-gnu set size:undefined disposed:false
+343 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-gnu 91ms (cache miss)
+344 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-gnu set size:undefined disposed:false
+345 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-x64 73ms (cache miss)
+346 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-freebsd-x64 set size:undefined disposed:false
+347 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-x64 106ms (cache miss)
+348 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-darwin-x64 set size:undefined disposed:false
+349 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-msvc 102ms (cache miss)
+350 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-win32-x64-msvc set size:undefined disposed:false
+351 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm64 293ms (cache miss)
+352 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-android-arm64 set size:undefined disposed:false
+353 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-openharmony-arm64 92ms (cache miss)
+354 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-openharmony-arm64 set size:undefined disposed:false
+355 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-openbsd-x64 99ms (cache miss)
+356 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-openbsd-x64 set size:undefined disposed:false
+357 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-musl 108ms (cache miss)
+358 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-musl set size:undefined disposed:false
+359 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-gnu 121ms (cache miss)
+360 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@rollup%2frollup-linux-x64-gnu set size:undefined disposed:false
+361 silly placeDep ROOT @esbuild/aix-ppc64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+362 silly placeDep ROOT @esbuild/android-arm@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+363 silly placeDep ROOT @esbuild/android-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+364 silly placeDep ROOT @esbuild/android-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+365 silly placeDep ROOT @esbuild/darwin-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+366 silly placeDep ROOT @esbuild/darwin-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+367 silly placeDep ROOT @esbuild/freebsd-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+368 silly placeDep ROOT @esbuild/freebsd-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+369 silly placeDep ROOT @esbuild/linux-arm@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+370 silly placeDep ROOT @esbuild/linux-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+371 silly placeDep ROOT @esbuild/linux-ia32@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+372 silly placeDep ROOT @esbuild/linux-loong64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+373 silly placeDep ROOT @esbuild/linux-mips64el@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+374 silly placeDep ROOT @esbuild/linux-ppc64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+375 silly placeDep ROOT @esbuild/linux-riscv64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+376 silly placeDep ROOT @esbuild/linux-s390x@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+377 silly placeDep ROOT @esbuild/linux-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+378 silly placeDep ROOT @esbuild/netbsd-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+379 silly placeDep ROOT @esbuild/netbsd-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+380 silly placeDep ROOT @esbuild/openbsd-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+381 silly placeDep ROOT @esbuild/openbsd-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+382 silly placeDep ROOT @esbuild/openharmony-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+383 silly placeDep ROOT @esbuild/sunos-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+384 silly placeDep ROOT @esbuild/win32-arm64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+385 silly placeDep ROOT @esbuild/win32-ia32@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+386 silly placeDep ROOT @esbuild/win32-x64@0.27.3 OK for: esbuild@0.27.3 want: 0.27.3
+387 silly placeDep ROOT nanoid@3.3.11 OK for: postcss@8.5.6 want: ^3.3.11
+388 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.6 want: ^1.1.1
+389 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.5.6 want: ^1.2.1
+390 silly placeDep ROOT @rollup/rollup-android-arm-eabi@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+391 silly placeDep ROOT @rollup/rollup-android-arm64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+392 silly placeDep ROOT @rollup/rollup-darwin-arm64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+393 silly placeDep ROOT @rollup/rollup-darwin-x64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+394 silly placeDep ROOT @rollup/rollup-freebsd-arm64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+395 silly placeDep ROOT @rollup/rollup-freebsd-x64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+396 silly placeDep ROOT @rollup/rollup-linux-arm-gnueabihf@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+397 silly placeDep ROOT @rollup/rollup-linux-arm-musleabihf@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+398 silly placeDep ROOT @rollup/rollup-linux-arm64-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+399 silly placeDep ROOT @rollup/rollup-linux-arm64-musl@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+400 silly placeDep ROOT @rollup/rollup-linux-loong64-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+401 silly placeDep ROOT @rollup/rollup-linux-loong64-musl@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+402 silly placeDep ROOT @rollup/rollup-linux-ppc64-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+403 silly placeDep ROOT @rollup/rollup-linux-ppc64-musl@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+404 silly placeDep ROOT @rollup/rollup-linux-riscv64-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+405 silly placeDep ROOT @rollup/rollup-linux-riscv64-musl@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+406 silly placeDep ROOT @rollup/rollup-linux-s390x-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+407 silly placeDep ROOT @rollup/rollup-linux-x64-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+408 silly placeDep ROOT @rollup/rollup-linux-x64-musl@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+409 silly placeDep ROOT @rollup/rollup-openbsd-x64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+410 silly placeDep ROOT @rollup/rollup-openharmony-arm64@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+411 silly placeDep ROOT @rollup/rollup-win32-arm64-msvc@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+412 silly placeDep ROOT @rollup/rollup-win32-ia32-msvc@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+413 silly placeDep ROOT @rollup/rollup-win32-x64-gnu@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+414 silly placeDep ROOT @rollup/rollup-win32-x64-msvc@4.59.0 OK for: rollup@4.59.0 want: 4.59.0
+415 silly placeDep ROOT @types/estree@1.0.8 OK for: rollup@4.59.0 want: 1.0.8
+416 silly fetch manifest vue@3.5.29
+417 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/vue cache-miss
+418 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/vue 247ms (cache updated)
+419 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/vue set size:undefined disposed:false
+420 silly placeDep ROOT @vue/compiler-dom@3.5.29 OK for: vue@3.5.29 want: 3.5.29
+421 silly placeDep ROOT @vue/compiler-sfc@3.5.29 OK for: vue@3.5.29 want: 3.5.29
+422 silly placeDep ROOT @vue/runtime-dom@3.5.29 OK for: vue@3.5.29 want: 3.5.29
+423 silly placeDep ROOT @vue/server-renderer@3.5.29 OK for: vue@3.5.29 want: 3.5.29
+424 silly placeDep ROOT @vue/shared@3.5.29 OK for: vue@3.5.29 want: 3.5.29
+425 silly fetch manifest @vue/compiler-core@3.5.29
+426 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-core cache-miss
+427 silly fetch manifest @babel/parser@^7.29.0
+428 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2fparser cache-miss
+429 silly fetch manifest estree-walker@^2.0.2
+430 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/estree-walker cache-miss
+431 silly fetch manifest magic-string@^0.30.21
+432 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/magic-string cache-miss
+433 silly fetch manifest @vue/compiler-ssr@3.5.29
+434 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr cache-miss
+435 silly fetch manifest @vue/compiler-core@3.5.29
+436 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-core cache-miss
+437 silly fetch manifest csstype@^3.2.3
+438 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/csstype cache-miss
+439 silly fetch manifest @vue/runtime-core@3.5.29
+440 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fruntime-core cache-miss
+441 silly fetch manifest @vue/reactivity@3.5.29
+442 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2freactivity cache-miss
+443 silly fetch manifest @vue/compiler-ssr@3.5.29
+444 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr cache-miss
+445 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/estree-walker 78ms (cache miss)
+446 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/estree-walker set size:undefined disposed:false
+447 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/csstype 80ms (cache miss)
+448 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/csstype set size:undefined disposed:false
+449 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fruntime-core 150ms (cache miss)
+450 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fruntime-core set size:undefined disposed:false
+451 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr 159ms (cache miss)
+452 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr set size:undefined disposed:false
+453 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr 165ms (cache miss)
+454 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-ssr set size:undefined disposed:false
+455 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/magic-string 171ms (cache miss)
+456 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/magic-string set size:undefined disposed:false
+457 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-core 188ms (cache miss)
+458 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-core set size:undefined disposed:false
+459 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-core 191ms (cache miss)
+460 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2fcompiler-core set size:undefined disposed:false
+461 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue%2freactivity 198ms (cache miss)
+462 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@vue%2freactivity set size:undefined disposed:false
+463 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel%2fparser 253ms (cache miss)
+464 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2fparser set size:undefined disposed:false
+465 silly placeDep ROOT @vue/compiler-core@3.5.29 OK for: @vue/compiler-dom@3.5.29 want: 3.5.29
+466 silly fetch manifest entities@^7.0.1
+467 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/entities cache-miss
+468 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/entities 94ms (cache miss)
+469 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/entities set size:undefined disposed:false
+470 silly placeDep ROOT @babel/parser@7.29.0 OK for: @vue/compiler-core@3.5.29 want: ^7.29.0
+471 silly placeDep ROOT entities@7.0.1 OK for: @vue/compiler-core@3.5.29 want: ^7.0.1
+472 silly placeDep ROOT estree-walker@2.0.2 OK for: @vue/compiler-core@3.5.29 want: ^2.0.2
+473 silly fetch manifest @babel/types@^7.29.0
+474 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2ftypes cache-miss
+475 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel%2ftypes 145ms (cache miss)
+476 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2ftypes set size:undefined disposed:false
+477 silly placeDep ROOT @babel/types@7.29.0 OK for: @babel/parser@7.29.0 want: ^7.29.0
+478 silly fetch manifest @babel/helper-string-parser@^7.27.1
+479 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2fhelper-string-parser cache-miss
+480 silly fetch manifest @babel/helper-validator-identifier@^7.28.5
+481 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2fhelper-validator-identifier cache-miss
+482 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel%2fhelper-string-parser 93ms (cache miss)
+483 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2fhelper-string-parser set size:undefined disposed:false
+484 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel%2fhelper-validator-identifier 93ms (cache miss)
+485 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@babel%2fhelper-validator-identifier set size:undefined disposed:false
+486 silly placeDep ROOT @babel/helper-string-parser@7.27.1 OK for: @babel/types@7.29.0 want: ^7.27.1
+487 silly placeDep ROOT @babel/helper-validator-identifier@7.28.5 OK for: @babel/types@7.29.0 want: ^7.28.5
+488 silly placeDep ROOT @vue/compiler-ssr@3.5.29 OK for: @vue/compiler-sfc@3.5.29 want: 3.5.29
+489 silly placeDep ROOT magic-string@0.30.21 OK for: @vue/compiler-sfc@3.5.29 want: ^0.30.21
+490 silly fetch manifest @jridgewell/sourcemap-codec@^1.5.5
+491 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@jridgewell%2fsourcemap-codec cache-miss
+492 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@jridgewell%2fsourcemap-codec 49ms (cache miss)
+493 silly packumentCache full:https://mirrors.huaweicloud.com/repository/npm/@jridgewell%2fsourcemap-codec set size:undefined disposed:false
+494 silly placeDep ROOT @vue/reactivity@3.5.29 OK for: @vue/runtime-dom@3.5.29 want: 3.5.29
+495 silly placeDep ROOT @vue/runtime-core@3.5.29 OK for: @vue/runtime-dom@3.5.29 want: 3.5.29
+496 silly placeDep ROOT csstype@3.2.3 OK for: @vue/runtime-dom@3.5.29 want: ^3.2.3
+497 silly placeDep ROOT @jridgewell/sourcemap-codec@1.5.5 OK for: magic-string@0.30.21 want: ^1.5.5
+498 warn EBADENGINE Unsupported engine {
+498 warn EBADENGINE   package: '@vitejs/plugin-vue@6.0.4',
+498 warn EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+498 warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+498 warn EBADENGINE }
+499 warn EBADENGINE Unsupported engine {
+499 warn EBADENGINE   package: 'vite@7.3.1',
+499 warn EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+499 warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+499 warn EBADENGINE }
+500 silly reify moves {}
+501 silly audit bulk request {
+501 silly audit   '@vitejs/plugin-vue': [ '6.0.4' ],
+501 silly audit   vite: [ '7.3.1' ],
+501 silly audit   vue: [ '3.5.29' ],
+501 silly audit   '@rolldown/pluginutils': [ '1.0.0-rc.2' ],
+501 silly audit   esbuild: [ '0.27.3' ],
+501 silly audit   fdir: [ '6.5.0' ],
+501 silly audit   fsevents: [ '2.3.3' ],
+501 silly audit   picomatch: [ '4.0.3' ],
+501 silly audit   postcss: [ '8.5.6' ],
+501 silly audit   rollup: [ '4.59.0' ],
+501 silly audit   tinyglobby: [ '0.2.15' ],
+501 silly audit   '@esbuild/aix-ppc64': [ '0.27.3' ],
+501 silly audit   '@esbuild/android-arm': [ '0.27.3' ],
+501 silly audit   '@esbuild/android-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/android-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/darwin-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/darwin-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/freebsd-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/freebsd-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-arm': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-ia32': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-loong64': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-mips64el': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-ppc64': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-riscv64': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-s390x': [ '0.27.3' ],
+501 silly audit   '@esbuild/linux-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/netbsd-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/netbsd-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/openbsd-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/openbsd-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/openharmony-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/sunos-x64': [ '0.27.3' ],
+501 silly audit   '@esbuild/win32-arm64': [ '0.27.3' ],
+501 silly audit   '@esbuild/win32-ia32': [ '0.27.3' ],
+501 silly audit   '@esbuild/win32-x64': [ '0.27.3' ],
+501 silly audit   nanoid: [ '3.3.11' ],
+501 silly audit   picocolors: [ '1.1.1' ],
+501 silly audit   'source-map-js': [ '1.2.1' ],
+501 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-android-arm64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-darwin-arm64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-darwin-x64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-freebsd-x64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-openbsd-x64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.59.0' ],
+501 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.59.0' ],
+501 silly audit   '@types/estree': [ '1.0.8' ],
+501 silly audit   '@vue/compiler-dom': [ '3.5.29' ],
+501 silly audit   '@vue/compiler-sfc': [ '3.5.29' ],
+501 silly audit   '@vue/runtime-dom': [ '3.5.29' ],
+501 silly audit   '@vue/server-renderer': [ '3.5.29' ],
+501 silly audit   '@vue/shared': [ '3.5.29' ],
+501 silly audit   '@vue/compiler-core': [ '3.5.29' ],
+501 silly audit   '@babel/parser': [ '7.29.0' ],
+501 silly audit   entities: [ '7.0.1' ],
+501 silly audit   'estree-walker': [ '2.0.2' ],
+501 silly audit   '@babel/types': [ '7.29.0' ],
+501 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+501 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+501 silly audit   '@vue/compiler-ssr': [ '3.5.29' ],
+501 silly audit   'magic-string': [ '0.30.21' ],
+501 silly audit   '@vue/reactivity': [ '3.5.29' ],
+501 silly audit   '@vue/runtime-core': [ '3.5.29' ],
+501 silly audit   csstype: [ '3.2.3' ],
+501 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ]
+501 silly audit }
+502 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-win32-ia32-msvc
+503 silly reify mark deleted [
+503 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+503 silly reify ]
+504 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-win32-arm64-msvc
+505 silly reify mark deleted [
+505 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+505 silly reify ]
+506 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-openharmony-arm64
+507 silly reify mark deleted [
+507 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-openharmony-arm64'
+507 silly reify ]
+508 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-openbsd-x64
+509 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-openbsd-x64' ]
+510 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-x64-musl
+511 silly reify mark deleted [
+511 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-x64-musl'
+511 silly reify ]
+512 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-x64-gnu
+513 silly reify mark deleted [
+513 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+513 silly reify ]
+514 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-s390x-gnu
+515 silly reify mark deleted [
+515 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+515 silly reify ]
+516 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-riscv64-musl
+517 silly reify mark deleted [
+517 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+517 silly reify ]
+518 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-riscv64-gnu
+519 silly reify mark deleted [
+519 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+519 silly reify ]
+520 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-ppc64-musl
+521 silly reify mark deleted [
+521 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+521 silly reify ]
+522 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-ppc64-gnu
+523 silly reify mark deleted [
+523 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+523 silly reify ]
+524 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-loong64-musl
+525 silly reify mark deleted [
+525 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+525 silly reify ]
+526 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-loong64-gnu
+527 silly reify mark deleted [
+527 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+527 silly reify ]
+528 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-arm64-musl
+529 silly reify mark deleted [
+529 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+529 silly reify ]
+530 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-arm64-gnu
+531 silly reify mark deleted [
+531 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+531 silly reify ]
+532 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-arm-musleabihf
+533 silly reify mark deleted [
+533 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+533 silly reify ]
+534 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-linux-arm-gnueabihf
+535 silly reify mark deleted [
+535 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+535 silly reify ]
+536 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-freebsd-x64
+537 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-freebsd-x64' ]
+538 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-freebsd-arm64
+539 silly reify mark deleted [
+539 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-freebsd-arm64'
+539 silly reify ]
+540 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-darwin-x64
+541 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-darwin-x64' ]
+542 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-darwin-arm64
+543 silly reify mark deleted [
+543 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-darwin-arm64'
+543 silly reify ]
+544 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-android-arm64
+545 silly reify mark deleted [
+545 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-android-arm64'
+545 silly reify ]
+546 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@rollup\rollup-android-arm-eabi
+547 silly reify mark deleted [
+547 silly reify   'F:\\Contract\\frontend\\node_modules\\@rollup\\rollup-android-arm-eabi'
+547 silly reify ]
+548 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\win32-ia32
+549 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\win32-ia32' ]
+550 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\win32-arm64
+551 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\win32-arm64' ]
+552 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\sunos-x64
+553 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\sunos-x64' ]
+554 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\openharmony-arm64
+555 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\openharmony-arm64' ]
+556 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\openbsd-x64
+557 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\openbsd-x64' ]
+558 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\openbsd-arm64
+559 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\openbsd-arm64' ]
+560 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\netbsd-x64
+561 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\netbsd-x64' ]
+562 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\netbsd-arm64
+563 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\netbsd-arm64' ]
+564 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-x64
+565 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-x64' ]
+566 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-s390x
+567 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-s390x' ]
+568 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-riscv64
+569 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-riscv64' ]
+570 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-ppc64
+571 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-ppc64' ]
+572 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-mips64el
+573 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-mips64el' ]
+574 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-loong64
+575 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-loong64' ]
+576 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-ia32
+577 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-ia32' ]
+578 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-arm64
+579 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-arm64' ]
+580 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\linux-arm
+581 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\linux-arm' ]
+582 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\freebsd-x64
+583 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\freebsd-x64' ]
+584 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\freebsd-arm64
+585 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\freebsd-arm64' ]
+586 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\darwin-x64
+587 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\darwin-x64' ]
+588 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\darwin-arm64
+589 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\darwin-arm64' ]
+590 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\android-x64
+591 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\android-x64' ]
+592 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\android-arm64
+593 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\android-arm64' ]
+594 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\android-arm
+595 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\android-arm' ]
+596 verbose reify failed optional dependency F:\Contract\frontend\node_modules\@esbuild\aix-ppc64
+597 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\@esbuild\\aix-ppc64' ]
+598 verbose reify failed optional dependency F:\Contract\frontend\node_modules\fsevents
+599 silly reify mark deleted [ 'F:\\Contract\\frontend\\node_modules\\fsevents' ]
+600 silly tarball no local data for @vue/runtime-core@https://mirrors.huaweicloud.com/repository/npm/@vue/runtime-core/-/runtime-core-3.5.29.tgz. Extracting by manifest.
+601 silly tarball no local data for magic-string@https://mirrors.huaweicloud.com/repository/npm/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+602 silly tarball no local data for @jridgewell/sourcemap-codec@https://mirrors.huaweicloud.com/repository/npm/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+603 silly tarball no local data for csstype@https://mirrors.huaweicloud.com/repository/npm/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+604 silly tarball no local data for @vue/reactivity@https://mirrors.huaweicloud.com/repository/npm/@vue/reactivity/-/reactivity-3.5.29.tgz. Extracting by manifest.
+605 silly tarball no local data for estree-walker@https://mirrors.huaweicloud.com/repository/npm/estree-walker/-/estree-walker-2.0.2.tgz. Extracting by manifest.
+606 silly tarball no local data for @vue/compiler-ssr@https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-ssr/-/compiler-ssr-3.5.29.tgz. Extracting by manifest.
+607 silly tarball no local data for @babel/helper-string-parser@https://mirrors.huaweicloud.com/repository/npm/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz. Extracting by manifest.
+608 silly tarball no local data for entities@https://mirrors.huaweicloud.com/repository/npm/entities/-/entities-7.0.1.tgz. Extracting by manifest.
+609 silly tarball no local data for @babel/parser@https://mirrors.huaweicloud.com/repository/npm/@babel/parser/-/parser-7.29.0.tgz. Extracting by manifest.
+610 silly tarball no local data for @babel/types@https://mirrors.huaweicloud.com/repository/npm/@babel/types/-/types-7.29.0.tgz. Extracting by manifest.
+611 silly tarball no local data for @babel/helper-validator-identifier@https://mirrors.huaweicloud.com/repository/npm/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz. Extracting by manifest.
+612 silly tarball no local data for @types/estree@https://mirrors.huaweicloud.com/repository/npm/@types/estree/-/estree-1.0.8.tgz. Extracting by manifest.
+613 silly tarball no local data for @vue/compiler-core@https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-core/-/compiler-core-3.5.29.tgz. Extracting by manifest.
+614 silly tarball no local data for @vue/shared@https://mirrors.huaweicloud.com/repository/npm/@vue/shared/-/shared-3.5.29.tgz. Extracting by manifest.
+615 silly tarball no local data for source-map-js@https://mirrors.huaweicloud.com/repository/npm/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+616 silly tarball no local data for picocolors@https://mirrors.huaweicloud.com/repository/npm/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+617 silly tarball no local data for @vue/server-renderer@https://mirrors.huaweicloud.com/repository/npm/@vue/server-renderer/-/server-renderer-3.5.29.tgz. Extracting by manifest.
+618 silly tarball no local data for nanoid@https://mirrors.huaweicloud.com/repository/npm/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+619 silly tarball no local data for @vue/compiler-sfc@https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-sfc/-/compiler-sfc-3.5.29.tgz. Extracting by manifest.
+620 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://mirrors.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.59.0.tgz. Extracting by manifest.
+621 silly tarball no local data for @vue/runtime-dom@https://mirrors.huaweicloud.com/repository/npm/@vue/runtime-dom/-/runtime-dom-3.5.29.tgz. Extracting by manifest.
+622 silly tarball no local data for tinyglobby@https://mirrors.huaweicloud.com/repository/npm/tinyglobby/-/tinyglobby-0.2.15.tgz. Extracting by manifest.
+623 silly tarball no local data for @vue/compiler-dom@https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-dom/-/compiler-dom-3.5.29.tgz. Extracting by manifest.
+624 silly tarball no local data for rollup@https://mirrors.huaweicloud.com/repository/npm/rollup/-/rollup-4.59.0.tgz. Extracting by manifest.
+625 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://mirrors.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.59.0.tgz. Extracting by manifest.
+626 silly tarball no local data for picomatch@https://mirrors.huaweicloud.com/repository/npm/picomatch/-/picomatch-4.0.3.tgz. Extracting by manifest.
+627 silly tarball no local data for postcss@https://mirrors.huaweicloud.com/repository/npm/postcss/-/postcss-8.5.6.tgz. Extracting by manifest.
+628 silly tarball no local data for @rolldown/pluginutils@https://mirrors.huaweicloud.com/repository/npm/@rolldown/pluginutils/-/pluginutils-1.0.0-rc.2.tgz. Extracting by manifest.
+629 silly tarball no local data for fdir@https://mirrors.huaweicloud.com/repository/npm/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+630 silly tarball no local data for @esbuild/win32-x64@https://mirrors.huaweicloud.com/repository/npm/@esbuild/win32-x64/-/win32-x64-0.27.3.tgz. Extracting by manifest.
+631 silly tarball no local data for @vitejs/plugin-vue@https://mirrors.huaweicloud.com/repository/npm/@vitejs/plugin-vue/-/plugin-vue-6.0.4.tgz. Extracting by manifest.
+632 silly tarball no local data for esbuild@https://mirrors.huaweicloud.com/repository/npm/esbuild/-/esbuild-0.27.3.tgz. Extracting by manifest.
+633 silly tarball no local data for vite@https://mirrors.huaweicloud.com/repository/npm/vite/-/vite-7.3.1.tgz. Extracting by manifest.
+634 silly tarball no local data for vue@https://mirrors.huaweicloud.com/repository/npm/vue/-/vue-3.5.29.tgz. Extracting by manifest.
+635 http fetch POST 405 https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/advisories/bulk 59ms
+636 silly audit bulk request failed [object Object]
+637 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@types/estree/-/estree-1.0.8.tgz 121ms (cache miss)
+638 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-ssr/-/compiler-ssr-3.5.29.tgz 125ms (cache miss)
+639 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/estree-walker/-/estree-walker-2.0.2.tgz 127ms (cache miss)
+640 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 128ms (cache miss)
+641 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 165ms (cache miss)
+642 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/shared/-/shared-3.5.29.tgz 170ms (cache miss)
+643 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/nanoid/-/nanoid-3.3.11.tgz 170ms (cache miss)
+644 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/picocolors/-/picocolors-1.1.1.tgz 172ms (cache miss)
+645 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/tinyglobby/-/tinyglobby-0.2.15.tgz 174ms (cache miss)
+646 http fetch POST 405 https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick 185ms
+647 verbose audit error HttpErrorGeneral: 405 Method Not Allowed - POST https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick
+647 verbose audit error     at D:\App\Node.js\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+647 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+647 verbose audit error     at async [getReport] (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:336:21)
+647 verbose audit error     at async AuditReport.run (D:\App\Node.js\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+647 verbose audit error   headers: [Object: null prototype] {
+647 verbose audit error     date: [ 'Thu, 26 Feb 2026 06:52:08 GMT' ],
+647 verbose audit error     'content-type': [ 'application/json;charset=UTF-8' ],
+647 verbose audit error     'transfer-encoding': [ 'chunked' ],
+647 verbose audit error     connection: [ 'keep-alive' ],
+647 verbose audit error     'set-cookie': [
+647 verbose audit error       'HWWAFSESID=dbfe5ee68166c2661f9; path=/',
+647 verbose audit error       'HWWAFSESTIME=1772088725797; path=/'
+647 verbose audit error     ],
+647 verbose audit error     'lubanops-gtrace-id': [ 'v-648614-1772088728656-1069123551' ],
+647 verbose audit error     'lubanops-nenv-id': [ '269996' ],
+647 verbose audit error     server: [ 'elb' ],
+647 verbose audit error     'x-fetch-attempts': [ '1' ]
+647 verbose audit error   },
+647 verbose audit error   statusCode: 405,
+647 verbose audit error   code: 'E405',
+647 verbose audit error   method: 'POST',
+647 verbose audit error   uri: 'https://mirrors.huaweicloud.com/repository/npm/-/npm/v1/security/audits/quick',
+647 verbose audit error   body: { errors: [ [Object] ] },
+647 verbose audit error   pkgid: 'quick'
+647 verbose audit error }
+648 silly audit error [object Object]
+649 silly audit report null
+650 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/fdir/-/fdir-6.5.0.tgz 224ms (cache miss)
+651 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rolldown/pluginutils/-/pluginutils-1.0.0-rc.2.tgz 235ms (cache miss)
+652 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/magic-string/-/magic-string-0.30.21.tgz 260ms (cache miss)
+653 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/reactivity/-/reactivity-3.5.29.tgz 263ms (cache miss)
+654 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-core/-/compiler-core-3.5.29.tgz 258ms (cache miss)
+655 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vitejs/plugin-vue/-/plugin-vue-6.0.4.tgz 255ms (cache miss)
+656 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/runtime-core/-/runtime-core-3.5.29.tgz 281ms (cache miss)
+657 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/esbuild/-/esbuild-0.27.3.tgz 266ms (cache miss)
+658 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/server-renderer/-/server-renderer-3.5.29.tgz 278ms (cache miss)
+659 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/picomatch/-/picomatch-4.0.3.tgz 277ms (cache miss)
+660 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/csstype/-/csstype-3.2.3.tgz 294ms (cache miss)
+661 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/source-map-js/-/source-map-js-1.2.1.tgz 296ms (cache miss)
+662 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 310ms (cache miss)
+663 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-dom/-/compiler-dom-3.5.29.tgz 304ms (cache miss)
+664 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel/parser/-/parser-7.29.0.tgz 339ms (cache miss)
+665 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/runtime-dom/-/runtime-dom-3.5.29.tgz 349ms (cache miss)
+666 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.59.0.tgz 351ms (cache miss)
+667 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@vue/compiler-sfc/-/compiler-sfc-3.5.29.tgz 356ms (cache miss)
+668 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.59.0.tgz 362ms (cache miss)
+669 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/rollup/-/rollup-4.59.0.tgz 411ms (cache miss)
+670 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/postcss/-/postcss-8.5.6.tgz 410ms (cache miss)
+671 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/vite/-/vite-7.3.1.tgz 429ms (cache miss)
+672 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/vue/-/vue-3.5.29.tgz 429ms (cache miss)
+673 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/entities/-/entities-7.0.1.tgz 503ms (cache miss)
+674 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@esbuild/win32-x64/-/win32-x64-0.27.3.tgz 503ms (cache miss)
+675 http fetch GET 200 https://mirrors.huaweicloud.com/repository/npm/@babel/types/-/types-7.29.0.tgz 616ms (cache miss)
+676 info run esbuild@0.27.3 postinstall node_modules/esbuild node install.js
+677 info run esbuild@0.27.3 postinstall { code: 0, signal: null }
+678 silly ADD node_modules/@jridgewell/sourcemap-codec
+679 silly ADD node_modules/csstype
+680 silly ADD node_modules/@vue/runtime-core
+681 silly ADD node_modules/@vue/reactivity
+682 silly ADD node_modules/magic-string
+683 silly ADD node_modules/@vue/compiler-ssr
+684 silly ADD node_modules/@babel/helper-validator-identifier
+685 silly ADD node_modules/@babel/helper-string-parser
+686 silly ADD node_modules/@babel/types
+687 silly ADD node_modules/estree-walker
+688 silly ADD node_modules/entities
+689 silly ADD node_modules/@babel/parser
+690 silly ADD node_modules/@vue/compiler-core
+691 silly ADD node_modules/@vue/shared
+692 silly ADD node_modules/@vue/server-renderer
+693 silly ADD node_modules/@vue/runtime-dom
+694 silly ADD node_modules/@vue/compiler-sfc
+695 silly ADD node_modules/@vue/compiler-dom
+696 silly ADD node_modules/@types/estree
+697 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+698 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+699 silly ADD
+700 silly ADD
+701 silly ADD
+702 silly ADD
+703 silly ADD
+704 silly ADD
+705 silly ADD
+706 silly ADD
+707 silly ADD
+708 silly ADD
+709 silly ADD
+710 silly ADD
+711 silly ADD
+712 silly ADD
+713 silly ADD
+714 silly ADD
+715 silly ADD
+716 silly ADD
+717 silly ADD
+718 silly ADD
+719 silly ADD
+720 silly ADD
+721 silly ADD
+722 silly ADD node_modules/source-map-js
+723 silly ADD node_modules/picocolors
+724 silly ADD node_modules/nanoid
+725 silly ADD node_modules/@esbuild/win32-x64
+726 silly ADD
+727 silly ADD
+728 silly ADD
+729 silly ADD
+730 silly ADD
+731 silly ADD
+732 silly ADD
+733 silly ADD
+734 silly ADD
+735 silly ADD
+736 silly ADD
+737 silly ADD
+738 silly ADD
+739 silly ADD
+740 silly ADD
+741 silly ADD
+742 silly ADD
+743 silly ADD
+744 silly ADD
+745 silly ADD
+746 silly ADD
+747 silly ADD
+748 silly ADD
+749 silly ADD
+750 silly ADD
+751 silly ADD node_modules/tinyglobby
+752 silly ADD node_modules/rollup
+753 silly ADD node_modules/postcss
+754 silly ADD node_modules/picomatch
+755 silly ADD
+756 silly ADD node_modules/fdir
+757 silly ADD node_modules/esbuild
+758 silly ADD node_modules/@rolldown/pluginutils
+759 silly ADD node_modules/vue
+760 silly ADD node_modules/vite
+761 silly ADD node_modules/@vitejs/plugin-vue
+762 verbose cwd F:\Contract\frontend
+763 verbose os Windows_NT 10.0.22621
+764 verbose node v18.20.8
+765 verbose npm  v10.8.2
+766 verbose exit 0
+767 info ok
