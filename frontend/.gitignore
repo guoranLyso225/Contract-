@@ -56,3 +56,7 @@ pnpm-debug.log*
 # Build/cache
 *.log
 .DS_Store
+
+Node.js/
+node_cache/
+**/node_cache/
